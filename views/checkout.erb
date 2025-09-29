@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <%= erb :_meta_tags %>
+    <title>Mayor's Proud Partnership Awards Luncheon 2025</title>
+    
+    <meta name="description" content="A demo of a payment on Stripe" />
+    <meta name="checkout_client_secret" content="<%= client_secret %>" />
+    
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://js.stripe.com/basil/stripe.js"></script>
+    <script src="checkout.js" defer></script>
+  </head>
+  <body>
+    <%= erb :_header %>
+    <main>
+      <!-- Display a payment form -->
+      <section id="checkout">
+        <!-- Checkout will insert the payment form here -->
+      </section>
+    </main>
+  </body>
+</html>

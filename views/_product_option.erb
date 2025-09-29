@@ -1,0 +1,9 @@
+
+<label class="product-item" aria-label="<%= product.name %>" aria-description="<%= product.description %>" for="<%= product.id %>">
+  <input type="radio" id="<%= product.id %>" name="product_id" value="<%= product.id %>">
+  <div class="product-item__content">
+    <span class="product-item__name"><%= product.name %></span>
+    <span class="product-item__price"><%= product.price %></span>
+    <span class="product-item__description"><%= product.description %></span>
+  </div>
+</label>

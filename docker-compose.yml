@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      RACK_ENV: development
+      APP_PORT: ${APP_PORT}
+      APP_DOMAIN: ${APP_DOMAIN}
+      STRIPE_API_KEY: ${STRIPE_API_KEY}
+      STRIPE_PUBLISHABLE_API_KEY: ${STRIPE_PUBLISHABLE_API_KEY}
+      STRIPE_PAYMENT_METHOD_CONFIGURATION_ID: ${STRIPE_PAYMENT_METHOD_CONFIGURATION_ID}
+      STRIPE_PRODUCT_IDS: ${STRIPE_PRODUCT_IDS}
+    volumes:
+      - .:/app
+    command: bundle exec ruby server.rb
+ 

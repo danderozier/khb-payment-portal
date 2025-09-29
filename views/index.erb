@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <%= erb :_meta_tags %>
+  <title>Mayor's Proud Partnership Awards Luncheon 2025</title>
+
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="form.js"></script>
+</head>
+<body>
+    <%= erb :_header %>
+    <main>
+      <section id="form">
+        <form action="/checkout" method="POST">
+          <fieldset>
+            <legend>Select a donation level:</legend>
+            <div class="product-list">
+              <% products.each do |product| %>
+                <%= erb :_product_option, locals: { product: product }, layout: false  %>
+              <% end %>
+            </div>
+          <button class="button" type="submit">Continue to Payment</button>
+        </form>
+      </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <%= erb :_meta_tags %>
+  <title>Thank you for your donation to Keep Houston Beautiful!</title>
+  
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="return.js" defer></script>
+</head>
+<body>
+  <%= erb :_header %>
+  <main>
+    <section id="success" class="hidden">
+      <p>
+        We appreciate your support! A confirmation email will be sent to <span id="customer-email"></span>.
+
+        If you have any questions, please email <a href="mailto:info@houstonbeautiful.org">info@houstonbeautiful.org</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
